@@ -1,0 +1,1 @@
+Revisar el documento completo de la arquitectura guardado en la descripción de la página entregable
