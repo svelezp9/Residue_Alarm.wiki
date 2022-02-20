@@ -13,3 +13,8 @@ This section of the standard comprises what should be considered the standard co
 * Field names should be all lowercase, using underscores instead of camelCase.
 * The class Meta should appear after the fields are defined, with a single blank line separating the fields and the class definition.
 * The order of model inner classes and standard methods should be as follows (noting that these are not all required):
+* If choices is defined for a given model field, define each choice as a list of tuples, with an all-uppercase name as a class attribute on the model
+
+
+References
+[Django_Documentation](https://docs.djangoproject.com/en/dev/internals/contributing/writing-code/coding-style/)
