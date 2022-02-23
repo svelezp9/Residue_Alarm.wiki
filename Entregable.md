@@ -23,5 +23,6 @@ Reconocimiento AI = es el componente encargado de realizar el procesamiento de l
 3.	DIMENSIÓN DEL SISTEMA
 Se espera que el sistema no se tarde más de 2 segundos en responderle al usuario móvil, los mesajes http/Rest son usualmente rapidos, para el lado del servidor se espera que se guarde la imagen en menos de 1 seg y se haga el reconocimiento en menos de 10 segundos. En cuanto a volumen de clientes no se espera que hallan excesivas peticiones, se puede esperar en una ciudad como Medellín un máximo de unas 10000 personas que usen la app (depende también del presupuesto para repartir los teléfonos con la app) y al tiempo se esperarían no más de unas 2000 peticiones. Se puede escalar si se distribuye la app por la playstore o la Ios store, agregando más servidores o aumentando los recursos del servidor ya existente.
 Depende también de que tan sucia esté la ciudad, Medellín por ejemplo es una ciudad “Limpia” una persona no se suele encontrar grandes concentraciones de basura muy seguido
-1) [Documento Base de Arquitectura](https://github.com/svelezp9/Residue_Alarm/files/8119549/Documento.Base.de.Arquitectura.docx)
+
+1) [Documento Base de Arquitectura](https://github.com/svelezp9/Residue_Alarm/files/8121014/Documento.Base.de.Arquitectura.docx)
 
