@@ -1,1 +1,1 @@
-1
+1) las rutas solo deben redireccionar a las vistas, no debe implementarse lógica en las rutas.
